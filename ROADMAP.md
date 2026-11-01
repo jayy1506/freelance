@@ -1,90 +1,54 @@
-# Roadmap & Execution Plan: GDPF.IN
+# Execution Roadmap: GDPF.IN
 
-This execution roadmap follows the **GSD Workflow** and **Ponytail Task Orchestration**, executed through the **Ralph Loop** (Plan -> Build -> Test/Verify in Browser -> Fix -> Commit -> Iterate).
+This roadmap implements the **GSD Workflow**, orchestrated with **Ponytail Task Tracking**, and executed through the **Ralph Loop**.
 
 ---
 
-## Phase Overview
+## Phase Breakdown
 
 ```mermaid
 graph TD
-    P1[Phase 1: Project Setup & Asset Pipeline] --> P2[Phase 2: Core Architecture & Design System]
-    P2 --> P3[Phase 3: Three.js 3D Photo Tunnel & Dynamic Interactions]
-    P3 --> P4[Phase 4: Story View, Lightbox & Contact System]
-    P4 --> P5[Phase 5: Content Engine, SEO & Client Config]
-    P5 --> P6[Phase 6: Performance Optimization, Ralph Loop Verification & Polish]
+    P1[Phase 1: Foundation, i18n & Story Routing] --> P2[Phase 2: 3D Depth, Transitions & Sound]
+    P2 --> P3[Phase 3: High-Conversion Features & Client Portal]
+    P3 --> P4[Phase 4: Multi-Language, Themes & Final Ralph Loop]
 ```
 
 ---
 
-## Phase 1: Project Setup & Asset Discovery Pipeline
-- [ ] **Task 1.1**: Initialize Vite project with Vanilla JS, install core dependencies (`three`, `gsap`, `lenis`, `sharp` as dev tool).
-- [ ] **Task 1.2**: Set up directory structure: `/reference/`, `/photos/`, `/scripts/`, `/src/`.
-- [ ] **Task 1.3**: Build automated image processing script (`scripts/process-images.mjs`) with `sharp`:
-  - Auto-discover wedding story folders in `/photos/<story-name>/`.
-  - Generate 1600px full WebP, 600px thumbnail WebP, and LQIP blur base64 strings.
-  - Output manifest `src/data/stories.json`.
-- [ ] **Task 1.4**: Provide fallback sample stories (Shubham-Siddhi, Monsoon Pre-Wedding, Destination Udaipur) so pipeline works immediately.
-- [ ] **Verification**: Run `npm run process-images` and verify output assets and `stories.json`. Commit Phase 1.
+## Phase 1: Foundation, i18n & Story Routing
+- [ ] **Task 1.1 Content Architecture**: Create `/content/` directory with `contact.json`, `packages.json`, `testimonials.json`, `availability.json`, `clients.json`, `before-after.json`, and `/content/i18n/` with `en.json`, `hi.json`, `mr.json` containing honest TODO placeholders.
+- [ ] **Task 1.2 Multi-Page Routing**: Set up Vite multi-page build for clean URLs: `/` (Home), `/stories/<slug>` (Story Page), and `/client` (Private Gallery).
+- [ ] **Task 1.3 Shared GDP Loader & Page Transitions**: Build GSAP page loader with luxury GDP monogram and smooth page-to-page transitions.
+- [ ] **Task 1.4 SEO & Devanagari Fonts**: Embed Devanagari Google Fonts (*Rozha One* & *Noto Sans Devanagari*), target keyword "wedding photographer in Nagpur", complete LocalBusiness schema, sitemap, robots, and OpenGraph.
+- [ ] **Verification 1**: Run `npm run build`, check routes and manifest. Commit Phase 1.
 
 ---
 
-## Phase 2: Core Architecture & Design System
-- [ ] **Task 2.1**: Establish CSS design system (`src/styles/theme.css`, `src/styles/base.css`, `src/styles/typography.css`):
-  - Gold & Deep Obsidian palette (`#08080a`, `#141418`, `#d4af37`, `#f4e4b5`).
-  - Google Fonts integration (*Cormorant Garamond* & *Inter*).
-  - Modern responsive reset and fluid typography.
-- [ ] **Task 2.2**: Implement Lenis smooth scrolling with GSAP ScrollTrigger sync.
-- [ ] **Task 2.3**: Build Curtain Intro component with shutter sound/flash animation and dismiss state.
-- [ ] **Task 2.4**: Build bespoke luxury cursor (gold dot + trailing magnetic ring, auto-disabled on touch).
-- [ ] **Task 2.5**: Construct Hero Section (Editorial Title, dynamic tagline, CTA, audio/ambient toggle).
-- [ ] **Verification**: Test intro reveal and smooth scroll across breakpoints. Commit Phase 2.
+## Phase 2: 3D and Motion
+- [ ] **Task 2.1 Photo-to-Story Morph Transition**: Clicking any card flies that 3D mesh toward the camera and expands fullscreen into the story view; back button reverses.
+- [ ] **Task 2.2 Depth-of-Field Blur & Light Sweep**: Implement shader-based depth-of-field soft focus on distant tunnel frames and scroll-driven warm light sweep.
+- [ ] **Task 2.3 Film-Strip 3D Cylinder Gallery**: Build horizontal 3D rotating cylindrical photo ribbon on story pages with drag momentum, wheel, and keyboard arrow navigation.
+- [ ] **Task 2.4 Hero Video Loop with Fallback**: Build hero video player with poster image, intersection observer pause/resume, and fallback to 3D photo tunnel if video is absent or connection is slow.
+- [ ] **Task 2.5 Sound Engine**: Web Audio shutter click sound on clicks and ambient audio toggle with persistent state in `localStorage` (default OFF, strictly adhering to autoplay rules).
+- [ ] **Verification 2**: Test 3D effects, film-strip cylinder, and sound toggle in browser. Commit Phase 2.
 
 ---
 
-## Phase 3: Three.js 3D Photo Tunnel & Dynamic Interactions
-- [ ] **Task 3.1**: Create Three.js canvas controller (`src/components/Tunnel3D.js`):
-  - Perspective camera with responsive FOV.
-  - Dynamic photo plane meshes mapped with real story textures from `stories.json`.
-  - Scroll-driven camera trajectory along Z-axis.
-- [ ] **Task 3.2**: Implement Depth-of-field effect, gold particle light sweep, and ambient fog.
-- [ ] **Task 3.3**: Implement mouse raycasting & interactive hover flight (frames drift toward camera on hover/click).
-- [ ] **Task 3.4**: Build 3D Tilt Gallery Cards for featured wedding stories (vanilla 3D transform with specular glare reflection).
-- [ ] **Task 3.5**: Implement mobile adaptation (reduced geometry, disabled postprocessing, high FPS fallback).
-- [ ] **Verification**: Benchmark 60fps performance on desktop and mobile viewports. Commit Phase 3.
+## Phase 3: Features that Win Clients
+- [ ] **Task 3.1 Live Date Checker**: Build calendar picker checking `availability.json` (and optional Google Calendar iCal URL in `config.js`). Display Available or Booked with suggested alternatives, and prefill enquiry form.
+- [ ] **Task 3.2 Package Prefill Integration**: Connect package cards from `packages.json` with "Request this package" prefilling event details and package tier in the enquiry form.
+- [ ] **Task 3.3 Testimonials Slider**: Wire testimonials slider to `testimonials.json` with couple photo, venue tags, and quotes (using TODO placeholders).
+- [ ] **Task 3.4 Instagram Feed Strip**: Build live feed module with URL in `config.js` and curated static fallback grid.
+- [ ] **Task 3.5 Private Client Portal (`/client`)**: Build client login with gallery code, hashed password verification (SHA-256 + salt via Web Crypto API), signed photo view, favorites checklist, individual & zip download, and expiry date check.
+- [ ] **Task 3.6 Before/After Color Grading Slider**: Interactive draggable divider comparing raw shot vs master grade from `before-after.json`.
+- [ ] **Verification 3**: Test date checker, package prefilling, private gallery password rejection, and before/after slider. Commit Phase 3.
 
 ---
 
-## Phase 4: Story View, Cinematic Lightbox & Real Contact
-- [ ] **Task 4.1**: Create full Story Gallery view / modal with 3D carousel and cinematic slider.
-- [ ] **Task 4.2**: Implement keyboard navigation (arrows, esc), swipe gestures, and next/prev story switcher.
-- [ ] **Task 4.3**: Implement full-screen Lightbox with zoom, photo metadata, and story context.
-- [ ] **Task 4.4**: Build Centralized Config (`src/config.js`) for phone, email, WhatsApp, Instagram with clear `TODO` markers.
-- [ ] **Task 4.5**: Build Enquiry Form with real-time validation and automatic WhatsApp URL prefill generator.
-- [ ] **Task 4.6**: Add persistent luxury floating WhatsApp booking badge.
-- [ ] **Verification**: Test form submission flow and WhatsApp URL formatting. Commit Phase 4.
-
----
-
-## Phase 5: Content Engine, SEO & Client Config
-- [ ] **Task 5.1**: Build `content.json` containing:
-  - Testimonials (reviews, venue names, ratings).
-  - Investment / Packages (Silver, Gold, Royal Platinum tiers with feature checklists).
-  - FAQ section and "The Journey" 4-step process.
-- [ ] **Task 5.2**: Render dynamic Testimonials slider and Packages grid driven by `content.json`.
-- [ ] **Task 5.3**: Complete SEO integration:
-  - Title, meta descriptions, OpenGraph tags, Twitter cards.
-  - JSON-LD LocalBusiness schema for Nagpur wedding photographer.
-  - Static `robots.txt` and `sitemap.xml`.
-- [ ] **Task 5.4**: Add favicon assets (SVG gold monogram + Apple touch icon).
-- [ ] **Verification**: Validate JSON-LD with structured data linter. Commit Phase 5.
-
----
-
-## Phase 6: Performance Optimization, Ralph Loop Verification & Polish
-- [ ] **Task 6.1**: Implement `prefers-reduced-motion` fallbacks across 3D and GSAP animations.
-- [ ] **Task 6.2**: Test and refine layout across 360px, 768px, 1280px, and 1920px viewports with browser subagent.
-- [ ] **Task 6.3**: Verify production build (`npm run build`) with zero warnings and zero errors.
-- [ ] **Task 6.4**: Run Lighthouse audits (Mobile: Perf >= 85, A11y >= 95, SEO >= 95).
-- [ ] **Task 6.5**: Create comprehensive `README.md` with instructions on adding new stories and 1-click deployment.
-- [ ] **Task 6.6**: Final Ralph Loop verification and print DONE.
+## Phase 4: Polish, Growth & Final Acceptance
+- [ ] **Task 4.1 Theme Toggle**: Light/Dark mode switcher with smooth CSS variable transition, saved in `localStorage`.
+- [ ] **Task 4.2 Language Switcher (EN / HI / MR)**: Toggle between English, Hindi, and Marathi with dynamic DOM string updates and saved preference.
+- [ ] **Task 4.3 Google Reviews Badge**: Link and widget placeholder with zero fake ratings.
+- [ ] **Task 4.4 WhatsApp Floating Button & Numbers**: Verify all communication hooks query `config.js` only.
+- [ ] **Task 4.5 Accessibility & Mobile Optimization**: Reduce 3D frames on mobile, disable postprocessing, disable cursor ring, test `prefers-reduced-motion`.
+- [ ] **Task 4.6 Ralph Loop Full Audit & README**: Test 360, 768, 1280, 1920 px viewports, run clean production build, document all setup steps in `README.md`, print DONE.
