@@ -43,12 +43,12 @@ export class Tunnel3D {
     const width = window.innerWidth;
     const height = window.innerHeight;
 
-    // Atmospheric dark luxury scene with deep champagne fog
+    // Atmospheric dark luxury scene with soft champagne depth fog
     this.scene = new THREE.Scene();
-    this.scene.fog = new THREE.FogExp2(0x070709, 0.00045);
+    this.scene.fog = new THREE.FogExp2(0x070709, 0.00015);
 
     // Perspective camera setup
-    this.camera = new THREE.PerspectiveCamera(55, width / height, 1, 8000);
+    this.camera = new THREE.PerspectiveCamera(55, width / height, 1, 10000);
     this.camera.position.set(0, 0, 500);
 
     // High performance renderer with tone mapping
@@ -122,21 +122,23 @@ export class Tunnel3D {
     if (allPhotos.length === 0) return;
 
     // Distribute frames along a deep continuous spiral spanning the entire site scroll
-    const totalFrames = this.isMobile ? 24 : 54;
-    const tunnelLength = 7500;
-    const radius = this.isMobile ? 280 : 420;
-    const frameGeometry = new THREE.PlaneGeometry(170, 110);
+    const totalFrames = this.isMobile ? 32 : 64;
+    const tunnelLength = 8500;
+    const baseRadius = this.isMobile ? 240 : 340;
+    const frameGeometry = new THREE.PlaneGeometry(175, 115);
 
     for (let i = 0; i < totalFrames; i++) {
       const item = allPhotos[i % allPhotos.length];
       const progress = i / totalFrames;
       
-      // Helical spiral formula with subtle organic wave
-      const angle = progress * Math.PI * 7.5; // Multiple graceful rotations
-      const zPos = 200 - progress * tunnelLength;
+      // Helical spiral formula with dynamic radial breathing
+      const angle = progress * Math.PI * 8.5;
+      const zPos = 300 - progress * tunnelLength;
 
-      const xPos = Math.cos(angle) * (radius + Math.sin(progress * 10) * 40);
-      const yPos = Math.sin(angle) * (radius * 0.75 + Math.cos(progress * 8) * 30);
+      // Variable radius ensures frames float directly across viewport at every scroll depth
+      const radius = baseRadius * (0.65 + 0.5 * Math.sin(progress * 13 + 1));
+      const xPos = Math.cos(angle) * radius;
+      const yPos = Math.sin(angle) * (radius * 0.72) + Math.cos(progress * 10) * 40;
 
       // Load thumbnail for silky smooth GPU rendering
       const texture = textureLoader.load(item.photo.thumb);
@@ -146,8 +148,11 @@ export class Tunnel3D {
       const material = new THREE.MeshStandardMaterial({
         map: texture,
         side: THREE.DoubleSide,
-        roughness: 0.3,
-        metalness: 0.15
+        roughness: 0.25,
+        metalness: 0.2,
+        emissive: 0x221a08,
+        emissiveMap: texture,
+        emissiveIntensity: 0.35
       });
 
       const mesh = new THREE.Mesh(frameGeometry, material);
@@ -163,7 +168,7 @@ export class Tunnel3D {
       const borderMat = new THREE.LineBasicMaterial({ 
         color: 0xd4af37, 
         transparent: true, 
-        opacity: 0.65 
+        opacity: 0.85 
       });
       const border = new THREE.LineSegments(borderGeo, borderMat);
       mesh.add(border);
@@ -187,22 +192,22 @@ export class Tunnel3D {
   }
 
   createAtmosphericParticles() {
-    const particleCount = this.isMobile ? 250 : 650;
+    const particleCount = this.isMobile ? 500 : 1400;
     const geometry = new THREE.BufferGeometry();
     const positions = new Float32Array(particleCount * 3);
     const colors = new Float32Array(particleCount * 3);
 
     const goldColor = new THREE.Color(0xd4af37);
     const lightGold = new THREE.Color(0xf5e5b8);
-    const whiteColor = new THREE.Color(0xffffff);
+    const warmWhite = new THREE.Color(0xffeedd);
 
     for (let i = 0; i < particleCount; i++) {
-      positions[i * 3] = (Math.random() - 0.5) * 1600;
-      positions[i * 3 + 1] = (Math.random() - 0.5) * 1200;
-      positions[i * 3 + 2] = 400 - Math.random() * 6200;
+      positions[i * 3] = (Math.random() - 0.5) * 1800;
+      positions[i * 3 + 1] = (Math.random() - 0.5) * 1400;
+      positions[i * 3 + 2] = 500 - Math.random() * 8800;
 
       const rand = Math.random();
-      const chosenColor = rand > 0.6 ? goldColor : (rand > 0.3 ? lightGold : whiteColor);
+      const chosenColor = rand > 0.6 ? goldColor : (rand > 0.3 ? lightGold : warmWhite);
       colors[i * 3] = chosenColor.r;
       colors[i * 3 + 1] = chosenColor.g;
       colors[i * 3 + 2] = chosenColor.b;
@@ -212,10 +217,10 @@ export class Tunnel3D {
     geometry.setAttribute('color', new THREE.BufferAttribute(colors, 3));
 
     const material = new THREE.PointsMaterial({
-      size: this.isMobile ? 2.5 : 4,
+      size: this.isMobile ? 3 : 4.5,
       vertexColors: true,
       transparent: true,
-      opacity: 0.8,
+      opacity: 0.85,
       blending: THREE.AdditiveBlending
     });
 
@@ -224,8 +229,8 @@ export class Tunnel3D {
   }
 
   updateScroll(progress) {
-    // Maps 0..1 to travel the complete length of the 3D tunnel (down to -7000)
-    this.targetScrollZ = progress * -7000;
+    // Maps 0..1 to travel the complete length of the 3D tunnel (down to -8000)
+    this.targetScrollZ = progress * -8000;
   }
 
   onMouseMove(e) {
