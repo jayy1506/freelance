@@ -1,0 +1,23 @@
+{
+  "_comment": "TODO: Client / Owner: Update before and after photo comparison pairs below.",
+  "pairs": [
+    {
+      "id": "ba-1",
+      "title": "Editorial Color Grading • Sangeet & Reception",
+      "couple": "Siddhi & Shubham",
+      "beforeLabel": "Raw Flat Sensor Capture",
+      "afterLabel": "Master Film Grade",
+      "beforeImg": "/optimized/shubham-siddhi/01-bridal-greenery-1600.webp",
+      "afterImg": "/optimized/shubham-siddhi/03-mehendi-hands-gold-saree-1600.webp"
+    },
+    {
+      "id": "ba-2",
+      "title": "Atmospheric Twilight & Sacred Vows",
+      "couple": "Siddhi & Shubham",
+      "beforeLabel": "Unedited Camera Raw",
+      "afterLabel": "Signature Golden Hour",
+      "beforeImg": "/optimized/shubham-siddhi/10-couple-traditional-pose-1600.webp",
+      "afterImg": "/optimized/shubham-siddhi/11-couple-tender-forehead-close-up-1600.webp"
+    }
+  ]
+}

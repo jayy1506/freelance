@@ -51,6 +51,37 @@
   --shadow-card: 0 10px 40px rgba(0, 0, 0, 0.65);
 }
 
+/* Luxury Light Mode Tokens */
+[data-theme="light"] {
+  --bg-primary: #fcfaf6;
+  --bg-secondary: #f4ede1;
+  --bg-surface: #ebe3d3;
+  --bg-surface-elevated: #dfd5c2;
+  --bg-card: rgba(245, 239, 230, 0.9);
+
+  --gold-primary: #b58509;
+  --gold-light: #d4af37;
+  --gold-glow: rgba(181, 133, 9, 0.2);
+  --gold-dark: #785800;
+  --gold-gradient: linear-gradient(135deg, #996e00 0%, #b58509 50%, #785800 100%);
+  --gold-border: rgba(181, 133, 9, 0.35);
+  --gold-border-hover: rgba(181, 133, 9, 0.8);
+
+  --text-primary: #1c1813;
+  --text-secondary: #473f35;
+  --text-muted: #786f63;
+  --text-gold: #9e7408;
+
+  --shadow-card: 0 10px 40px rgba(60, 48, 28, 0.12);
+}
+
+/* Devanagari Typography Harmonization (Hindi & Marathi) */
+body.devanagari-active {
+  --font-serif: 'Rozha One', 'Noto Sans Devanagari', 'Cormorant Garamond', serif;
+  --font-sans: 'Noto Sans Devanagari', 'Inter', sans-serif;
+  letter-spacing: 0.01em;
+}
+
 /* Reduced Motion Override */
 @media (prefers-reduced-motion: reduce) {
   *, ::before, ::after {

@@ -14,6 +14,12 @@ import { CurtainIntro } from './components/CurtainIntro.js';
 import { CustomCursor } from './components/CustomCursor.js';
 import { ContactForm } from './components/ContactForm.js';
 import { TestimonialsSlider } from './components/TestimonialsSlider.js';
+import { DateChecker } from './components/DateChecker.js';
+import { BeforeAfterSlider } from './components/BeforeAfterSlider.js';
+import { InstagramStrip } from './components/InstagramStrip.js';
+
+import { i18n } from './utils/i18n.js';
+import { sound } from './utils/sound.js';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -24,23 +30,156 @@ class GDPFApp {
     this.lenis = null;
     this.tunnel3D = null;
     this.lightbox = null;
+    this.currentTheme = localStorage.getItem('gdpf_theme') || 'dark';
 
     this.init();
   }
 
   init() {
+    this.setupTheme();
+    this.setupSound();
+    this.setupI18n();
     this.setupSmoothScroll();
     this.setupCursor();
     this.setupCurtain();
     this.setupLightbox();
     this.setup3DTunnel();
+    this.setupHeroVideo();
+    this.renderDateChecker();
     this.renderStories();
+    this.renderInstagramStrip();
     this.renderProcess();
+    this.renderBeforeAfter();
     this.renderPackages();
     this.renderTestimonials();
     this.setupContact();
     this.setupNavigation();
     this.bindConfig();
+  }
+
+  setupTheme() {
+    document.documentElement.setAttribute('data-theme', this.currentTheme);
+    const themeBtn = document.getElementById('themeToggleBtn');
+    if (!themeBtn) return;
+
+    this.updateThemeIcon(themeBtn);
+
+    themeBtn.addEventListener('click', () => {
+      sound.playHoverTick();
+      this.currentTheme = this.currentTheme === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', this.currentTheme);
+      localStorage.setItem('gdpf_theme', this.currentTheme);
+      this.updateThemeIcon(themeBtn);
+    });
+  }
+
+  updateThemeIcon(btn) {
+    if (this.currentTheme === 'light') {
+      btn.innerHTML = `
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="5"/>
+          <line x1="12" y1="1" x2="12" y2="3"/>
+          <line x1="12" y1="21" x2="12" y2="23"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="1" y1="12" x2="3" y2="12"/>
+          <line x1="21" y1="12" x2="23" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+      `;
+      btn.setAttribute('title', 'Switch to Dark Mode');
+    } else {
+      btn.innerHTML = `
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      `;
+      btn.setAttribute('title', 'Switch to Light Mode');
+    }
+  }
+
+  setupSound() {
+    const soundBtn = document.getElementById('soundToggleBtn');
+    if (!soundBtn) return;
+
+    const updateSoundUI = (enabled) => {
+      if (enabled) {
+        soundBtn.classList.add('active');
+        soundBtn.innerHTML = `
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/>
+          </svg>
+        `;
+        soundBtn.setAttribute('title', 'Mute Sound');
+      } else {
+        soundBtn.classList.remove('active');
+        soundBtn.innerHTML = `
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+            <line x1="23" y1="9" x2="17" y2="15"/>
+            <line x1="17" y1="9" x2="23" y2="15"/>
+          </svg>
+        `;
+        soundBtn.setAttribute('title', 'Enable Sound (Shutter & Music)');
+      }
+    };
+
+    updateSoundUI(sound.isEnabled);
+    sound.onStateChange(updateSoundUI);
+
+    soundBtn.addEventListener('click', () => {
+      sound.toggle();
+    });
+  }
+
+  setupI18n() {
+    i18n.init();
+
+    const langBtns = document.querySelectorAll('.lang-btn');
+    langBtns.forEach(btn => {
+      const lang = btn.getAttribute('data-lang');
+      if (lang === i18n.currentLang) {
+        btn.classList.add('active');
+      } else {
+        btn.classList.remove('active');
+      }
+
+      btn.addEventListener('click', () => {
+        sound.playHoverTick();
+        i18n.setLanguage(lang);
+        langBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  }
+
+  setupHeroVideo() {
+    const video = document.getElementById('heroVideo');
+    if (!video) return;
+
+    // Check slow connection or Save-Data preference
+    const connection = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+    if (connection && (connection.saveData || connection.effectiveType === '2g' || connection.effectiveType === 'slow-2g')) {
+      // Keep video paused and rely purely on poster and 3D floating frames
+      video.pause();
+      video.style.display = 'none';
+      return;
+    }
+
+    // IntersectionObserver to pause video when off-screen to preserve battery & GPU
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          video.play().catch(() => {});
+        } else {
+          video.pause();
+        }
+      });
+    }, { threshold: 0.1 });
+
+    observer.observe(video);
   }
 
   setupSmoothScroll() {
@@ -73,7 +212,6 @@ class GDPFApp {
 
     if (curtainEl) {
       new CurtainIntro(curtainEl, flashEl, () => {
-        // Trigger subtle hero entrance animations
         gsap.from('.hero-badge, .hero-title, .hero-subtitle, .hero-actions', {
           opacity: 0,
           y: 28,
@@ -97,12 +235,12 @@ class GDPFApp {
     if (!canvasContainer || this.stories.length === 0) return;
 
     this.tunnel3D = new Tunnel3D(canvasContainer, this.stories, (storySlug, photoIndex) => {
+      sound.playShutterClick();
       if (this.lightbox) {
         this.lightbox.open(storySlug, photoIndex);
       }
     });
 
-    // Wire up global page scroll to drive camera through tunnel everywhere
     if (this.lenis) {
       this.lenis.on('scroll', (e) => {
         if (this.tunnel3D && e.progress !== undefined) {
@@ -122,6 +260,13 @@ class GDPFApp {
         }
       }
     });
+  }
+
+  renderDateChecker() {
+    const container = document.getElementById('dateCheckerSection');
+    if (container) {
+      new DateChecker(container);
+    }
   }
 
   renderStories() {
@@ -167,26 +312,60 @@ class GDPFApp {
       </div>
     `).join('');
 
-    // Attach 3D tilt effect and click handlers to each card
     const cardEls = container.querySelectorAll('.story-card');
     cardEls.forEach((card) => {
       new TiltCard(card);
 
-      const openStory = () => {
+      const triggerStoryTransition = () => {
+        sound.playShutterClick();
         const slug = card.getAttribute('data-slug');
-        if (this.lightbox) {
-          this.lightbox.open(slug, 0);
+        const img = card.querySelector('.story-card-img');
+
+        if (!img) {
+          window.location.href = `/stories/?story=${slug}`;
+          return;
         }
+
+        // Shared element fly-in zoom transition
+        const rect = img.getBoundingClientRect();
+        const clone = img.cloneNode(true);
+        clone.className = 'story-flyin-clone';
+        clone.style.top = `${rect.top}px`;
+        clone.style.left = `${rect.left}px`;
+        clone.style.width = `${rect.width}px`;
+        clone.style.height = `${rect.height}px`;
+        document.body.appendChild(clone);
+
+        // Animate clone expand to full viewport
+        gsap.to(clone, {
+          top: 0,
+          left: 0,
+          width: '100vw',
+          height: '100vh',
+          borderRadius: 0,
+          duration: 0.65,
+          ease: 'power3.inOut',
+          onComplete: () => {
+            window.location.href = `/stories/?story=${slug}`;
+          }
+        });
       };
 
-      card.addEventListener('click', openStory);
+      card.addEventListener('click', triggerStoryTransition);
       card.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
-          openStory();
+          triggerStoryTransition();
         }
       });
     });
+  }
+
+  renderInstagramStrip() {
+    const container = document.getElementById('instagramSection');
+    if (container) {
+      new InstagramStrip(container);
+    }
   }
 
   renderProcess() {
@@ -200,6 +379,13 @@ class GDPFApp {
         <p class="process-step-desc">${step.description}</p>
       </div>
     `).join('');
+  }
+
+  renderBeforeAfter() {
+    const container = document.getElementById('beforeAfterContainer');
+    if (container) {
+      new BeforeAfterSlider(container);
+    }
   }
 
   renderPackages() {
@@ -229,9 +415,9 @@ class GDPFApp {
       </div>
     `).join('');
 
-    // Pre-select celebration in enquiry form when clicking package CTA
     container.querySelectorAll('.package-cta-btn').forEach(btn => {
       btn.addEventListener('click', () => {
+        sound.playShutterClick();
         const pkgName = btn.getAttribute('data-package');
         const notes = document.getElementById('eventNotes');
         if (notes) {
@@ -256,7 +442,6 @@ class GDPFApp {
   }
 
   setupNavigation() {
-    // Header shadow on scroll
     const header = document.getElementById('siteHeader');
     window.addEventListener('scroll', () => {
       if (window.scrollY > 50) {
@@ -266,7 +451,6 @@ class GDPFApp {
       }
     }, { passive: true });
 
-    // Smooth scroll to anchor links using Lenis
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       anchor.addEventListener('click', (e) => {
         const targetId = anchor.getAttribute('href');
@@ -274,6 +458,7 @@ class GDPFApp {
           const targetEl = document.querySelector(targetId);
           if (targetEl) {
             e.preventDefault();
+            sound.playHoverTick();
             if (this.lenis) {
               this.lenis.scrollTo(targetEl, { offset: -70 });
             } else {
@@ -284,8 +469,8 @@ class GDPFApp {
       });
     });
 
-    // Scroll indicator click
     document.getElementById('scrollIndicator')?.addEventListener('click', () => {
+      sound.playHoverTick();
       const tunnel = document.getElementById('tunnel');
       if (tunnel) {
         if (this.lenis) this.lenis.scrollTo(tunnel);
@@ -295,26 +480,27 @@ class GDPFApp {
   }
 
   bindConfig() {
-    // Current copyright year
     const yearEl = document.getElementById('currentYear');
     if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-    // Studio phone & email from config.js
     const phoneEl = document.getElementById('configPhone');
     if (phoneEl) phoneEl.textContent = STUDIO_CONFIG.phone;
 
     const emailEl = document.getElementById('configEmail');
     if (emailEl) emailEl.textContent = STUDIO_CONFIG.email;
 
-    // Floating whatsapp URL
     const floatWa = document.getElementById('floatingWhatsapp');
     if (floatWa) {
       floatWa.href = `https://wa.me/${STUDIO_CONFIG.whatsappNumber}?text=${encodeURIComponent(STUDIO_CONFIG.whatsappTemplates.general)}`;
     }
+
+    const reviewBadge = document.getElementById('googleReviewsBadge');
+    if (reviewBadge && STUDIO_CONFIG.googleReviewUrl) {
+      reviewBadge.href = STUDIO_CONFIG.googleReviewUrl;
+    }
   }
 }
 
-// Bootstrap application on DOMContentLoaded
 window.addEventListener('DOMContentLoaded', () => {
   new GDPFApp();
 });

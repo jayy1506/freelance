@@ -61,11 +61,12 @@ export class Tunnel3D {
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, this.isMobile ? 1.5 : 2));
     this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
     this.renderer.toneMappingExposure = 1.15;
+    this.renderer.setClearColor(0x070709, 1);
 
     this.container.appendChild(this.renderer.domElement);
 
     // Ambient & directional luxury gold lighting
-    const ambientLight = new THREE.AmbientLight(0xfff6e5, 1.1);
+    const ambientLight = new THREE.AmbientLight(0xfff6e5, 1.2);
     this.scene.add(ambientLight);
 
     const dirLight1 = new THREE.DirectionalLight(0xd4af37, 1.4);
@@ -75,6 +76,10 @@ export class Tunnel3D {
     const dirLight2 = new THREE.DirectionalLight(0xf4e4b5, 0.8);
     dirLight2.position.set(-300, -300, -1000);
     this.scene.add(dirLight2);
+
+    // Dynamic warm light sweep that passes across frames as user scrolls
+    this.sweepLight = new THREE.PointLight(0xffd875, 4.0, 1400);
+    this.scene.add(this.sweepLight);
 
     // Build the grand continuous tunnel
     this.createPhotoFrames();
@@ -117,9 +122,9 @@ export class Tunnel3D {
     if (allPhotos.length === 0) return;
 
     // Distribute frames along a deep continuous spiral spanning the entire site scroll
-    const totalFrames = this.isMobile ? 18 : 36;
-    const tunnelLength = 5500;
-    const radius = this.isMobile ? 260 : 380;
+    const totalFrames = this.isMobile ? 24 : 54;
+    const tunnelLength = 7500;
+    const radius = this.isMobile ? 280 : 420;
     const frameGeometry = new THREE.PlaneGeometry(170, 110);
 
     for (let i = 0; i < totalFrames; i++) {
@@ -219,8 +224,8 @@ export class Tunnel3D {
   }
 
   updateScroll(progress) {
-    // Maps 0..1 to travel the complete length of the 3D tunnel (down to -5200)
-    this.targetScrollZ = progress * -5200;
+    // Maps 0..1 to travel the complete length of the 3D tunnel (down to -7000)
+    this.targetScrollZ = progress * -7000;
   }
 
   onMouseMove(e) {
@@ -253,6 +258,16 @@ export class Tunnel3D {
     // Smooth camera Z scroll interpolation
     this.currentScrollZ += (this.targetScrollZ - this.currentScrollZ) * 0.08;
     this.camera.position.z = 500 + this.currentScrollZ;
+
+    // Dynamic warm light sweep tracking slightly ahead of the camera
+    if (this.sweepLight) {
+      this.sweepLight.position.set(
+        Math.sin(elapsedTime * 1.5) * 160,
+        Math.cos(elapsedTime * 1.2) * 120,
+        this.camera.position.z - 300
+      );
+      this.sweepLight.intensity = 3.2 + Math.sin(elapsedTime * 2.5) * 1.2;
+    }
 
     // Fluid mouse parallax
     this.camera.position.x += (this.mouse.x * 70 - this.camera.position.x) * 0.05;

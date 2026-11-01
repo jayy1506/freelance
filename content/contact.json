@@ -1,0 +1,16 @@
+{
+  "_comment": "TODO: Client / Owner: Update studio contact information below before launch.",
+  "studioName": "Gaurav Dhage Photography & Films",
+  "tagline": "Luxury Wedding Photography & Cinematic Films",
+  "phone": "+91 98765 43210",
+  "phoneLabel": "Direct Studio Line",
+  "phoneTodo": "TODO: Replace with client direct phone number",
+  "whatsappNumber": "919876543210",
+  "whatsappTodo": "TODO: Replace with client WhatsApp international number",
+  "email": "hello@gdpf.in",
+  "emailTodo": "TODO: Replace with client booking email",
+  "address": "Nagpur, Maharashtra, India",
+  "addressTodo": "TODO: Replace with exact studio address in Nagpur",
+  "businessHours": "10:00 AM - 8:00 PM IST (Mon - Sun)",
+  "travelPolicy": "Available for destination weddings across India and worldwide"
+}

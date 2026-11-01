@@ -1,0 +1,124 @@
+{
+  "_comment": "TODO: Client / Owner: All user-facing strings are localized here. You can edit visible text without touching code.",
+  "langCode": "en",
+  "langName": "English",
+  "nav": {
+    "tunnel": "3D Gallery",
+    "stories": "Stories",
+    "journey": "The Journey",
+    "packages": "Investment",
+    "reviews": "Reviews",
+    "dateChecker": "Check Date",
+    "beforeAfter": "Artistry",
+    "client": "Client Portal",
+    "enquire": "Enquire",
+    "bookDate": "Book Date"
+  },
+  "curtain": {
+    "brandTag": "Gaurav Dhage Photography & Films • Nagpur",
+    "title": "A Symphony of Light, Vows & Raw Emotion",
+    "btn": "Enter Experience"
+  },
+  "hero": {
+    "badge": "Luxury Wedding Documentarian • Nagpur & Destinations",
+    "titlePrefix": "Where Timeless Heritage",
+    "titleSpan": "Meets Modern Romance",
+    "subtitle": "Based in Nagpur and documenting palatial love stories worldwide. We craft heirloom visual legacies for couples who demand cinematic mastery and heartfelt storytelling.",
+    "exploreStories": "Explore Stories",
+    "stepTunnel": "Step into 3D Tunnel",
+    "scroll": "Scroll to Explore"
+  },
+  "tunnel": {
+    "badge": "Interactive 3D Immersion",
+    "title": "The Gallery of Sacred Moments",
+    "desc": "Journey through our visual archives floating in space. Every sacred vow and timeless glance preserved in perspective.",
+    "hint": "Interactive 3D Universe • Hover & Click any floating frame to view story"
+  },
+  "stories": {
+    "badge": "Selected Stories",
+    "title": "Heirloom Wedding Documentaries",
+    "desc": "Every celebration has a heartbeat. Explore our recent weddings from grand Maratha heritage ceremonies in Nagpur to royal destination palaces.",
+    "explorePrompt": "Explore Story",
+    "frames": "Frames"
+  },
+  "journey": {
+    "badge": "The Experience",
+    "title": "The Four Chapters of Your Story",
+    "desc": "From the initial chemistry meeting to the delivery of your bespoke Italian leather heirloom album.",
+    "step1Title": "The First Meeting & Chemistry",
+    "step1Desc": "We sit over coffee or a video call to understand who you are, your personal romance, family nuances, and the rhythm of your celebration.",
+    "step2Title": "The Vision Board & Pre-Shoot",
+    "step2Desc": "From misty sunrise shoots in Pench forest reserves to royal palatial silhouettes in Rajasthan, we define a custom cinematic look tailored solely to you.",
+    "step3Title": "The Wedding Day Immersion",
+    "step3Desc": "Unobtrusive, discreet, and endlessly attentive. We capture genuine tears, stolen glances, vibrant pheras, and electric sangeet dance floors without staged awkwardness.",
+    "step4Title": "The Masterpiece Curation",
+    "step4Desc": "Each frame receives meticulous color grading in our signature warm champagne palette, accompanied by a 4K bespoke wedding film and handcrafted albums."
+  },
+  "packages": {
+    "badge": "Investment & Collections",
+    "title": "Bespoke Wedding Collections",
+    "desc": "Transparent, luxury wedding collections crafted for discerning couples.",
+    "popularBadge": "Most Popular Collection",
+    "reserveBtn": "Request This Collection"
+  },
+  "dateChecker": {
+    "badge": "Real-Time Availability",
+    "title": "Check Your Wedding Date",
+    "desc": "Verify if Gaurav Dhage is available for your special day. We strictly document a limited number of celebrations each season.",
+    "label": "Select Your Wedding Date",
+    "btn": "Check Availability",
+    "available": "Congratulations! Gaurav Dhage is currently AVAILABLE on this date.",
+    "booked": "This date is currently BOOKED.",
+    "nearbyTitle": "Recommended Nearby Free Dates:",
+    "proceedBtn": "Proceed to Reserve This Date"
+  },
+  "beforeAfter": {
+    "badge": "Visual Mastery",
+    "title": "Raw Capture vs Master Grade",
+    "desc": "Drag the slider to reveal our signature color science and timeless film tones."
+  },
+  "testimonials": {
+    "badge": "Kind Words",
+    "title": "Love Notes from Our Couples"
+  },
+  "instagram": {
+    "badge": "Live From Instagram",
+    "title": "@gauravdhagephotography",
+    "follow": "Follow on Instagram"
+  },
+  "contact": {
+    "badge": "Reservations",
+    "title": "Let Us Craft Your Heirloom",
+    "desc": "We limit our calendar to guarantee bespoke artistry for every couple.",
+    "phoneLabel": "Direct Studio Line",
+    "emailLabel": "Booking Inquiries",
+    "studioLabel": "Main Studio",
+    "studioLocation": "Nagpur, Maharashtra (Available Worldwide)",
+    "coupleNamesLabel": "Couples' Names *",
+    "coupleNamesPlaceholder": "e.g. Priya & Rohan",
+    "eventDateLabel": "Wedding Date *",
+    "eventTypeLabel": "Celebration Type",
+    "locationLabel": "City / Venue",
+    "locationPlaceholder": "e.g. Nagpur / Chitnavis Centre",
+    "notesLabel": "Your Vision & Notes",
+    "notesPlaceholder": "Tell us about the ceremonies, estimated guests, special vision...",
+    "submitBtn": "Send Enquiry via WhatsApp",
+    "submitEmailBtn": "Send via Email",
+    "notice": "Instant direct connect with Gaurav Dhage • Strictly confidential"
+  },
+  "clientPortal": {
+    "badge": "Private Access",
+    "title": "Client Gallery Portal",
+    "desc": "Enter your unique gallery code and access password to view and download your wedding heirloom collection.",
+    "codeLabel": "Gallery Code",
+    "passwordLabel": "Password",
+    "loginBtn": "Enter Private Gallery",
+    "downloadAll": "Download Complete ZIP",
+    "favorites": "My Favorites",
+    "logout": "Log Out"
+  },
+  "footer": {
+    "credit": "Gaurav Dhage Photography & Films (GDPF.IN). All rights reserved.",
+    "handcrafted": "Handcrafted for luxury wedding legacies in Nagpur, Maharashtra & Destinations worldwide."
+  }
+}

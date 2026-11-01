@@ -1,0 +1,58 @@
+{
+  "_comment": "TODO: Client / Owner: Update starting prices and package inclusions below. Do not invent final rates.",
+  "currency": "₹",
+  "currencyCode": "INR",
+  "packages": [
+    {
+      "id": "heritage",
+      "slug": "heritage-collection",
+      "name": "The Heritage Tale",
+      "duration": "1 - 2 Days Coverage",
+      "price": "TODO: Contact for Pricing",
+      "priceNote": "Starting investment • Custom dates upon enquiry",
+      "isPopular": false,
+      "features": [
+        "Lead Candid Photography led by Gaurav Dhage",
+        "Traditional Photography & Lighting Master",
+        "Coverage across all pre-wedding and wedding rituals",
+        "Full resolution fine-art edited digital stills",
+        "Online private gallery with cloud download",
+        "TODO: Add custom package inclusion"
+      ]
+    },
+    {
+      "id": "royal",
+      "slug": "royal-cinematic",
+      "name": "The Royal Cinematic Experience",
+      "duration": "2 - 3 Days Full Story",
+      "price": "TODO: Contact for Pricing",
+      "priceNote": "Signature Collection • Strictly limited to 20 weddings annually",
+      "isPopular": true,
+      "features": [
+        "Complete Photography & Cinema Team led by Gaurav Dhage",
+        "Cinematic 4K Wedding Highlight Film (5-8 min) + Documentary Feature",
+        "Concept Pre-Wedding Shoot with location scouting",
+        "Aerial Drone Cinematography (venue and weather permitting)",
+        "Handcrafted Italian flush-mount leather heirloom album",
+        "TODO: Add custom package inclusion"
+      ]
+    },
+    {
+      "id": "destination",
+      "slug": "imperial-destination",
+      "name": "The Imperial Destination",
+      "duration": "3 - 5 Days Palace / Overseas",
+      "price": "TODO: Contact for Pricing",
+      "priceNote": "Bespoke production • All logistics and travel coordinated",
+      "isPopular": false,
+      "features": [
+        "Comprehensive multi-camera cinema & stills production crew",
+        "Same-Day / Next-Day edit teaser for your wedding reception",
+        "Two Artisan Leather Heirloom Albums + Parent Gift Folios",
+        "Fine art portrait studio setup during sangeet/reception",
+        "All uncompressed raw footage & master stills on custom walnut wood drive",
+        "TODO: Add custom package inclusion"
+      ]
+    }
+  ]
+}

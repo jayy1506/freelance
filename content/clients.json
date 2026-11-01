@@ -1,0 +1,25 @@
+{
+  "_comment": "TODO: Client / Owner: Update private client gallery records. Passwords must never be stored as plain text. Store only salted SHA-256 hashes.",
+  "galleries": [
+    {
+      "code": "SS2026",
+      "couple": "Shubham & Siddhi",
+      "event": "Royal Heritage Wedding",
+      "date": "2026-10-24",
+      "expiryDate": "2027-12-31",
+      "salt": "gdpf_salt_8741",
+      "passwordHash": "0bc1d13fd0f1c5a8741d1e89367c3d4dc66e4454b32a257498c1936986bfeff1",
+      "defaultPasswordHint": "wedding2026 (for verification/demo testing)",
+      "zipDownloadUrl": "/optimized/shubham-siddhi/shubham-siddhi-full-gallery.zip",
+      "photos": [
+        { "id": "p01", "name": "01-bridal-greenery.jpg", "thumb": "/optimized/shubham-siddhi/01-bridal-greenery-600.webp", "full": "/optimized/shubham-siddhi/01-bridal-greenery-1600.webp" },
+        { "id": "p02", "name": "02-bridal-red-saree.jpg", "thumb": "/optimized/shubham-siddhi/02-bridal-red-saree-600.webp", "full": "/optimized/shubham-siddhi/02-bridal-red-saree-1600.webp" },
+        { "id": "p03", "name": "03-mehendi-hands-gold-saree.jpg", "thumb": "/optimized/shubham-siddhi/03-mehendi-hands-gold-saree-600.webp", "full": "/optimized/shubham-siddhi/03-mehendi-hands-gold-saree-1600.webp" },
+        { "id": "p04", "name": "04-bw-bride-portrait.jpg", "thumb": "/optimized/shubham-siddhi/04-bw-bride-portrait-600.webp", "full": "/optimized/shubham-siddhi/04-bw-bride-portrait-1600.webp" },
+        { "id": "p08", "name": "08-couple-embrace-greenery.jpg", "thumb": "/optimized/shubham-siddhi/08-couple-embrace-greenery-600.webp", "full": "/optimized/shubham-siddhi/08-couple-embrace-greenery-1600.webp" },
+        { "id": "p11", "name": "11-couple-tender-forehead-close-up.jpg", "thumb": "/optimized/shubham-siddhi/11-couple-tender-forehead-close-up-600.webp", "full": "/optimized/shubham-siddhi/11-couple-tender-forehead-close-up-1600.webp" },
+        { "id": "p12", "name": "12-bw-couple-intimate-moment.jpg", "thumb": "/optimized/shubham-siddhi/12-bw-couple-intimate-moment-600.webp", "full": "/optimized/shubham-siddhi/12-bw-couple-intimate-moment-1600.webp" }
+      ]
+    }
+  ]
+}

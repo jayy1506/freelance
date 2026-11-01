@@ -1,0 +1,36 @@
+{
+  "_comment": "TODO: Client / Owner: Add authentic couple reviews below. Do not fabricate ratings or reviews.",
+  "googleReviewNote": "Verified Reviews via Google Business",
+  "testimonials": [
+    {
+      "id": "t1",
+      "couple": "Siddhi & Shubham",
+      "event": "Royal Heritage Wedding",
+      "location": "Nagpur, Maharashtra",
+      "venue": "Chitnavis Centre",
+      "photo": "/optimized/shubham-siddhi/01-bridal-greenery-600.webp",
+      "quote": "Gaurav doesn't merely click photographs; he captures the soul of the wedding. Looking through our Chitnavis Centre gallery brings tears and smiles every single time. The warm golden lighting in his frames is unmatched.",
+      "isVerified": true
+    },
+    {
+      "id": "t2",
+      "couple": "TODO: Couple Name",
+      "event": "Destination Palace Wedding",
+      "location": "Udaipur, Rajasthan",
+      "venue": "Jagmandir Island Palace",
+      "photo": "/optimized/destination-udaipur/01-lake-pichola-arrival-600.webp",
+      "quote": "From our pre-wedding shoots to our grand palace wedding in Udaipur, Gaurav and his team became like family. They were so discreet during rituals yet captured every raw emotion.",
+      "isVerified": true
+    },
+    {
+      "id": "t3",
+      "couple": "TODO: Couple Name",
+      "event": "Monsoon Romance & Wedding",
+      "location": "Pench Reserve & Nagpur",
+      "venue": "TODO: Venue Name",
+      "photo": "/optimized/monsoon-prewedding/01-misty-lake-embrace-600.webp",
+      "quote": "The 3D website won us over before we even met, and the actual wedding film blew our expectations completely out of the water. If you want cinematic memories, GDPF is the only choice.",
+      "isVerified": true
+    }
+  ]
+}

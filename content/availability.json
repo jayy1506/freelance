@@ -1,0 +1,18 @@
+{
+  "_comment": "TODO: Client / Owner: Update your real wedding bookings below (YYYY-MM-DD format).",
+  "timezone": "Asia/Kolkata",
+  "bookedDates": [
+    "2026-11-15",
+    "2026-11-21",
+    "2026-11-28",
+    "2026-12-05",
+    "2026-12-12",
+    "2026-12-14",
+    "2026-12-19",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-02-06",
+    "2027-02-14"
+  ],
+  "note": "TODO: Dates listed above are marked Booked. All other dates show as Available. Connect Google Calendar iCal in config.js for auto-sync."
+}

@@ -1048,7 +1048,7 @@ textarea:focus-visible {
 /* Process Section ("The Journey") */
 .process-section {
   padding: var(--space-xl) var(--container-pad);
-  background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 50%, var(--bg-primary) 100%);
+  background: transparent;
   position: relative;
 }
 
@@ -1061,17 +1061,20 @@ textarea:focus-visible {
 }
 
 .process-card {
-  background: var(--bg-surface);
-  border: 1px solid rgba(212, 175, 55, 0.15);
+  background: rgba(14, 14, 20, 0.65);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(212, 175, 55, 0.22);
   border-radius: var(--radius-md);
   padding: 2.25rem;
   position: relative;
-  transition: transform var(--transition-smooth), border-color var(--transition-smooth);
+  transition: transform var(--transition-smooth), border-color var(--transition-smooth), box-shadow var(--transition-smooth);
 }
 
 .process-card:hover {
   transform: translateY(-4px);
-  border-color: var(--gold-border-hover);
+  border-color: var(--gold-primary);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7), 0 0 20px rgba(212, 175, 55, 0.15);
 }
 
 .process-step-num {
@@ -1079,7 +1082,7 @@ textarea:focus-visible {
   font-size: 2.5rem;
   font-weight: 600;
   color: var(--gold-primary);
-  opacity: 0.6;
+  opacity: 0.8;
   margin-bottom: 1rem;
   line-height: 1;
 }
@@ -1102,6 +1105,7 @@ textarea:focus-visible {
   padding: var(--space-xl) var(--container-pad);
   max-width: var(--container-max);
   margin: 0 auto;
+  background: transparent;
 }
 
 .packages-grid {
@@ -1112,8 +1116,10 @@ textarea:focus-visible {
 }
 
 .package-card {
-  background: var(--bg-surface);
-  border: 1px solid rgba(212, 175, 55, 0.2);
+  background: rgba(14, 14, 20, 0.65);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(212, 175, 55, 0.22);
   border-radius: var(--radius-lg);
   padding: 2.5rem 2rem;
   display: flex;
@@ -1124,8 +1130,10 @@ textarea:focus-visible {
 
 .package-card.popular {
   border-color: var(--gold-primary);
-  background: linear-gradient(180deg, #181822 0%, #13131b 100%);
-  box-shadow: 0 10px 40px rgba(212, 175, 55, 0.12);
+  background: rgba(22, 22, 32, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 10px 40px rgba(212, 175, 55, 0.18);
   transform: scale(1.02);
 }
 
@@ -1239,7 +1247,7 @@ textarea:focus-visible {
 /* Testimonials Section */
 .testimonials-section {
   padding: var(--space-xl) var(--container-pad);
-  background: var(--bg-secondary);
+  background: transparent;
   position: relative;
   overflow: hidden;
 }
@@ -1249,6 +1257,13 @@ textarea:focus-visible {
   margin: 0 auto;
   position: relative;
   text-align: center;
+  background: rgba(14, 14, 20, 0.65);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: var(--radius-lg);
+  padding: 3rem 2rem;
+  box-shadow: var(--shadow-card);
 }
 
 .testimonial-slide {
@@ -1358,8 +1373,10 @@ textarea:focus-visible {
   align-items: center;
   gap: 1rem;
   padding: 1rem 1.25rem;
-  background: var(--bg-surface);
-  border: 1px solid rgba(212, 175, 55, 0.15);
+  background: rgba(14, 14, 20, 0.65);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
   border-radius: var(--radius-md);
   text-decoration: none;
   color: var(--text-primary);
@@ -1391,7 +1408,9 @@ textarea:focus-visible {
 
 /* Form Styles */
 .enquiry-form-card {
-  background: var(--bg-surface);
+  background: rgba(14, 14, 20, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border: 1px solid var(--gold-border);
   border-radius: var(--radius-lg);
   padding: clamp(1.75rem, 5vw, 3rem);
@@ -1578,3 +1597,676 @@ textarea:focus-visible {
   font-size: 0.8rem;
   color: var(--text-muted);
 }
+
+/* ==========================================================================
+   Header Utilities (Theme, Sound, Language, Client Portal)
+   ========================================================================== */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.header-icon-btn {
+  background: rgba(20, 20, 26, 0.6);
+  border: 1px solid var(--gold-border);
+  color: var(--gold-light);
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.header-icon-btn:hover {
+  background: rgba(212, 175, 55, 0.15);
+  border-color: var(--gold-primary);
+  transform: scale(1.05);
+}
+
+.header-icon-btn.active {
+  background: var(--gold-gradient);
+  color: #08080a;
+  border-color: var(--gold-primary);
+}
+
+.lang-switch-wrap {
+  display: flex;
+  background: rgba(20, 20, 26, 0.7);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-full);
+  padding: 2px;
+}
+
+.lang-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.lang-btn:hover {
+  color: var(--gold-light);
+}
+
+.lang-btn.active {
+  background: var(--gold-gradient);
+  color: #08080a;
+  font-weight: 600;
+}
+
+.header-client-link {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--gold-light);
+  text-decoration: none;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-full);
+  transition: all var(--transition-fast);
+}
+
+.header-client-link:hover {
+  background: rgba(212, 175, 55, 0.15);
+  border-color: var(--gold-primary);
+}
+
+@media (max-width: 992px) {
+  .nav-links {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   Hero Video Loop & Fallback
+   ========================================================================== */
+.hero-video-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.28;
+  z-index: 0;
+  pointer-events: none;
+  filter: contrast(1.1) saturate(1.1);
+  transition: opacity 1s ease;
+}
+
+/* ==========================================================================
+   Live Date Checker Widget
+   ========================================================================== */
+.date-checker-section {
+  padding: var(--space-lg) var(--container-pad);
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.date-checker-card {
+  background: rgba(14, 14, 20, 0.65);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-lg);
+  padding: clamp(2rem, 5vw, 3.5rem);
+  box-shadow: var(--shadow-card);
+  max-width: 860px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.date-checker-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  color: var(--text-primary);
+  margin-bottom: 0.85rem;
+}
+
+.date-checker-desc {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  max-width: 640px;
+  margin: 0 auto 2rem;
+}
+
+.date-checker-form {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.date-input-wrap {
+  text-align: left;
+}
+
+.date-checker-label {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--text-secondary);
+  margin-bottom: 0.4rem;
+}
+
+.date-picker-input {
+  min-width: 240px;
+}
+
+.checker-submit-btn {
+  padding: 0.85rem 1.8rem;
+}
+
+.date-checker-result {
+  margin-top: 1.5rem;
+}
+
+.date-status-box {
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  text-align: left;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.date-status-box.available {
+  background: rgba(34, 197, 94, 0.08);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+}
+
+.date-status-box.booked {
+  background: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+.date-status-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--radius-full);
+  margin-bottom: 0.75rem;
+}
+
+.available-badge {
+  background: rgba(34, 197, 94, 0.2);
+  color: #4ade80;
+}
+
+.booked-badge {
+  background: rgba(245, 158, 11, 0.2);
+  color: #fbbf24;
+}
+
+.date-status-heading {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.date-status-msg {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.25rem;
+  line-height: 1.5;
+}
+
+.alternative-dates-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.alt-date-chip {
+  background: rgba(20, 20, 26, 0.7);
+  border: 1px solid var(--gold-border);
+  color: var(--gold-light);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.alt-date-chip:hover {
+  background: var(--gold-primary);
+  color: #08080a;
+  transform: translateY(-2px);
+}
+
+.lock-date-btn {
+  display: inline-block;
+}
+
+/* ==========================================================================
+   Before / After Color Grading Slider
+   ========================================================================== */
+.before-after-section {
+  padding: var(--space-xl) var(--container-pad);
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.before-after-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.before-after-header {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.ba-pair-selector {
+  display: flex;
+  background: rgba(20, 20, 26, 0.6);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-full);
+  padding: 4px;
+  gap: 4px;
+}
+
+.ba-selector-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  padding: 0.45rem 1.1rem;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.ba-selector-btn.active {
+  background: var(--gold-gradient);
+  color: #08080a;
+  font-weight: 600;
+}
+
+.ba-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--gold-border);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: ew-resize;
+  background: #000;
+}
+
+.ba-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.ba-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ba-tag {
+  position: absolute;
+  top: 1.25rem;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radius-full);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.tag-after {
+  right: 1.25rem;
+  background: rgba(8, 8, 12, 0.8);
+  color: var(--gold-light);
+  border: 1px solid var(--gold-border);
+}
+
+.tag-before {
+  left: 1.25rem;
+  background: rgba(8, 8, 12, 0.8);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.ba-handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 44px;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.ba-handle-line {
+  flex: 1;
+  width: 2px;
+  background: var(--gold-primary);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.8);
+}
+
+.ba-handle-grip {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--gold-gradient);
+  color: #08080a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7), 0 0 20px rgba(212, 175, 55, 0.6);
+}
+
+.ba-caption-note {
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 1rem;
+}
+
+/* ==========================================================================
+   Instagram Strip Section
+   ========================================================================== */
+.insta-section {
+  padding: var(--space-xl) var(--container-pad);
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.insta-strip-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.insta-profile-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: var(--text-primary);
+  font-size: 1.05rem;
+  padding: 0.6rem 1.5rem;
+  border-radius: var(--radius-full);
+  background: var(--bg-surface);
+  border: 1px solid var(--gold-border);
+  transition: all var(--transition-fast);
+}
+
+.insta-profile-link:hover {
+  border-color: var(--gold-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.15);
+}
+
+.insta-handle {
+  font-weight: 500;
+  color: var(--gold-light);
+}
+
+.insta-badge {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.insta-photos-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+}
+
+@media (max-width: 900px) {
+  .insta-photos-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .insta-photos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.insta-photo-tile {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  display: block;
+}
+
+.insta-tile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  display: block;
+}
+
+.insta-tile-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 8, 12, 0.6);
+  opacity: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity var(--transition-fast);
+}
+
+.insta-photo-tile:hover .insta-tile-img {
+  transform: scale(1.08);
+}
+
+.insta-photo-tile:hover .insta-tile-overlay {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   Google Reviews Badge Placeholder
+   ========================================================================== */
+.google-reviews-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-full);
+  text-decoration: none;
+  color: var(--text-primary);
+  margin-top: 1.5rem;
+  transition: all var(--transition-fast);
+}
+
+.google-reviews-card:hover {
+  border-color: var(--gold-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.15);
+}
+
+.google-reviews-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.google-reviews-text {
+  text-align: left;
+}
+
+.google-reviews-label {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--gold-primary);
+}
+
+.google-reviews-sub {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   Story Page & 3D Film Strip Ribbon Styling
+   ========================================================================== */
+.filmstrip-section {
+  padding: var(--space-lg) var(--container-pad);
+  max-width: var(--container-max);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.filmstrip-header {
+  margin-bottom: 1.5rem;
+}
+
+.filmstrip-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.filmstrip-hint {
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+
+.filmstrip-canvas-container {
+  width: 100%;
+  height: 480px;
+  position: relative;
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.filmstrip-canvas-container:active {
+  cursor: grabbing;
+}
+
+.story-photos-masonry {
+  columns: 3 320px;
+  column-gap: 1.5rem;
+  padding: 1.5rem 0;
+}
+
+.story-masonry-item {
+  break-inside: avoid;
+  margin-bottom: 1.5rem;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--gold-border);
+  box-shadow: var(--shadow-card);
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.story-masonry-item:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold-primary);
+}
+
+.story-photo-frame {
+  position: relative;
+  overflow: hidden;
+}
+
+.story-photo-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.story-masonry-item:hover .story-photo-img {
+  transform: scale(1.05);
+}
+
+.photo-overlay-glass {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 8, 12, 0.45);
+  opacity: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity var(--transition-fast);
+}
+
+.photo-expand-icon {
+  background: rgba(20, 20, 26, 0.85);
+  border: 1px solid var(--gold-border);
+  color: var(--gold-light);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-full);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+.story-masonry-item:hover .photo-overlay-glass {
+  opacity: 1;
+}
+
+.story-nav-section {
+  padding: var(--space-xl) var(--container-pad);
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.story-nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  border-top: 1px solid rgba(212, 175, 55, 0.2);
+  padding-top: 2.5rem;
+}
+
+/* ==========================================================================
+   Shared Element Zoom Fly-In Clone
+   ========================================================================== */
+.story-flyin-clone {
+  position: fixed;
+  z-index: 10001;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.9), 0 0 40px rgba(212, 175, 55, 0.4);
+  pointer-events: none;
+  transition: all 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+}
+

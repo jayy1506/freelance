@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Private Client Portal | Gaurav Dhage Photography &amp; Films (GDPF.IN)</title>
+  <meta name="description" content="Private luxury wedding gallery portal for Gaurav Dhage Photography clients. Access and download your heirloom wedding collection.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body class="client-portal-body">
+  <!-- Shared GDP Logo Transition Loader -->
+  <div class="gdp-loader" id="gdpLoader" aria-hidden="true">
+    <div class="gdp-loader-crest">
+      <svg viewBox="0 0 100 100" fill="none">
+        <circle cx="50" cy="50" r="44" stroke="#d4af37" stroke-width="1.5" stroke-dasharray="4 2"/>
+        <text x="50" y="60" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="32" font-weight="600" fill="#f4e4b5">GD</text>
+      </svg>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a href="/" class="brand-link" aria-label="Home">
+      <span class="brand-monogram">GD</span>
+      <div class="brand-info">
+        <span class="brand-name">Gaurav Dhage</span>
+        <span class="brand-location">Client Portal • GDPF.IN</span>
+      </div>
+    </a>
+    <a href="/" class="header-cta-btn">← Back to Portfolio</a>
+  </header>
+
+  <main class="client-portal-main">
+    <!-- Login Card -->
+    <div class="client-login-container" id="loginView">
+      <div class="client-login-card">
+        <span class="section-badge">Client Portal</span>
+        <h1 class="client-portal-title">Access Your Wedding Collection</h1>
+        <p class="client-portal-desc">
+          Enter your unique gallery code and password provided in your delivery email.
+        </p>
+
+        <form id="clientLoginForm" class="client-form" novalidate>
+          <div class="form-field">
+            <label for="galleryCode" class="form-label">Gallery Code</label>
+            <input type="text" id="galleryCode" class="form-input" placeholder="e.g. SS2026" required autocomplete="off">
+          </div>
+          <div class="form-field">
+            <label for="galleryPassword" class="form-label">Password</label>
+            <input type="password" id="galleryPassword" class="form-input" placeholder="••••••••" required>
+          </div>
+          <div id="loginError" class="login-error-msg" role="alert"></div>
+
+          <button type="submit" class="form-submit-btn" id="loginBtn">
+            <span>Unlock Gallery</span>
+          </button>
+        </form>
+        <p class="form-notice">Need assistance? WhatsApp Gaurav directly at +91 98765 43210</p>
+      </div>
+    </div>
+
+    <!-- Authenticated Gallery View -->
+    <div class="client-gallery-view" id="galleryView" style="display: none;">
+      <div class="client-gallery-header">
+        <div>
+          <span class="section-badge" id="clientEvent">Wedding Collection</span>
+          <h1 class="client-couple-name" id="clientCouple">Couple Names</h1>
+          <p class="client-expiry-note" id="clientExpiry">Access Valid Through: 2027-12-31</p>
+        </div>
+        <div class="client-actions-bar">
+          <button class="btn-primary" id="downloadZipBtn">
+            <span>📥 Download Complete ZIP</span>
+          </button>
+          <button class="btn-secondary" id="logoutBtn">
+            <span>Log Out</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="favorites-bar">
+        <span>Favorites Selected: <strong id="favCount">0</strong></span>
+        <button class="btn-secondary" id="downloadFavsBtn" style="padding: 0.4rem 1rem; font-size: 0.75rem;">Download Favorites</button>
+      </div>
+
+      <div class="client-photos-grid" id="clientPhotosGrid">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="/src/client-portal.js"></script>
+</body>
+</html>
