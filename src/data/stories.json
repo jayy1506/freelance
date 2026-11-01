@@ -1,0 +1,235 @@
+{
+  "generatedAt": "2026-11-01T03:38:39.631Z",
+  "totalStories": 3,
+  "totalPhotos": 14,
+  "stories": [
+    {
+      "slug": "destination-udaipur",
+      "title": "Destination Udaipur",
+      "category": "Destination Wedding",
+      "photoCount": 5,
+      "cover": {
+        "id": "destination-udaipur-1",
+        "rawName": "01-lake-pichola-arrival.jpg",
+        "alt": "Destination Udaipur - Lake pichola arrival",
+        "full": "/optimized/destination-udaipur/01-lake-pichola-arrival-1600.webp",
+        "thumb": "/optimized/destination-udaipur/01-lake-pichola-arrival-600.webp",
+        "placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABwAwCdASoUAA0APyV8tVGuJ6UisAgBwCSJYwC7AB42xjOH4YAA/tzWCX4v4TSAnZWzdfFyeh4jE4N1CA8tkmAjKAAAAA==",
+        "width": 1920,
+        "height": 1280,
+        "aspectRatio": 1.5,
+        "isCover": true
+      },
+      "photos": [
+        {
+          "id": "destination-udaipur-1",
+          "rawName": "01-lake-pichola-arrival.jpg",
+          "alt": "Destination Udaipur - Lake pichola arrival",
+          "full": "/optimized/destination-udaipur/01-lake-pichola-arrival-1600.webp",
+          "thumb": "/optimized/destination-udaipur/01-lake-pichola-arrival-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABwAwCdASoUAA0APyV8tVGuJ6UisAgBwCSJYwC7AB42xjOH4YAA/tzWCX4v4TSAnZWzdfFyeh4jE4N1CA8tkmAjKAAAAA==",
+          "width": 1920,
+          "height": 1280,
+          "aspectRatio": 1.5,
+          "isCover": true
+        },
+        {
+          "id": "destination-udaipur-2",
+          "rawName": "02-palace-courtyard-sangeet.jpg",
+          "alt": "Destination Udaipur - Palace courtyard sangeet",
+          "full": "/optimized/destination-udaipur/02-palace-courtyard-sangeet-1600.webp",
+          "thumb": "/optimized/destination-udaipur/02-palace-courtyard-sangeet-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAABQAwCdASoUAA0APyV+tFGuKCUisAgBwCSJY2R5ADc1acqCwAD+7hxHj80MFvKYxhjYXXwCWL9qkerHAkEAAA==",
+          "width": 1920,
+          "height": 1280,
+          "aspectRatio": 1.5,
+          "isCover": false
+        },
+        {
+          "id": "destination-udaipur-3",
+          "rawName": "03-royal-portrait.jpg",
+          "alt": "Destination Udaipur - Royal portrait",
+          "full": "/optimized/destination-udaipur/03-royal-portrait-1600.webp",
+          "thumb": "/optimized/destination-udaipur/03-royal-portrait-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAwCdASoUAA0APyV6tFGuJ6UisAgBwCSJYwC7AB6WhBiUKnSLKAAA/uXsV6a4+V08lx6rN1fHgshuSxV6t7Ivtn8EVKAA",
+          "width": 1920,
+          "height": 1280,
+          "aspectRatio": 1.5,
+          "isCover": false
+        },
+        {
+          "id": "destination-udaipur-4",
+          "rawName": "04-fireworks-over-water.jpg",
+          "alt": "Destination Udaipur - Fireworks over water",
+          "full": "/optimized/destination-udaipur/04-fireworks-over-water-1600.webp",
+          "thumb": "/optimized/destination-udaipur/04-fireworks-over-water-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACQAwCdASoUAA0APyV6tFGuJ6UisAgBwCSJQBOgA8bcOV+tL5wAAP7l7HZUlwfHwOvlv4FFDgHv0p5Ejk+1RltJo6ELzLNAAAA=",
+          "width": 1920,
+          "height": 1280,
+          "aspectRatio": 1.5,
+          "isCover": false
+        },
+        {
+          "id": "destination-udaipur-5",
+          "rawName": "05-seven-vows-pheras.jpg",
+          "alt": "Destination Udaipur - Seven vows pheras",
+          "full": "/optimized/destination-udaipur/05-seven-vows-pheras-1600.webp",
+          "thumb": "/optimized/destination-udaipur/05-seven-vows-pheras-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAwCdASoUAA0APyV6tVGuJ6UisAgBwCSJQBOgA8bYyGiNGgAA/uXsdlSXB8fA63MMsJOFTPBkGSIUuWwJVkcIk2LrZHgA",
+          "width": 1920,
+          "height": 1280,
+          "aspectRatio": 1.5,
+          "isCover": false
+        }
+      ]
+    },
+    {
+      "slug": "monsoon-prewedding",
+      "title": "Monsoon Prewedding",
+      "category": "Pre-Wedding Story",
+      "photoCount": 4,
+      "cover": {
+        "id": "monsoon-prewedding-1",
+        "rawName": "01-misty-lake-embrace.jpg",
+        "alt": "Monsoon Prewedding - Misty lake embrace",
+        "full": "/optimized/monsoon-prewedding/01-misty-lake-embrace-1600.webp",
+        "thumb": "/optimized/monsoon-prewedding/01-misty-lake-embrace-600.webp",
+        "placeholder": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAwCdASoUAA0APyWAtlKuKCUisAgBwCSJZwC/OB42xkNsWdIAAP7l7HZUlwfHwOtzDK9ILKQGmbxJxf0uL4AA",
+        "width": 1920,
+        "height": 1280,
+        "aspectRatio": 1.5,
+        "isCover": true
+      },
+      "photos": [
+        {
+          "id": "monsoon-prewedding-1",
+          "rawName": "01-misty-lake-embrace.jpg",
+          "alt": "Monsoon Prewedding - Misty lake embrace",
+          "full": "/optimized/monsoon-prewedding/01-misty-lake-embrace-1600.webp",
+          "thumb": "/optimized/monsoon-prewedding/01-misty-lake-embrace-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAwCdASoUAA0APyWAtlKuKCUisAgBwCSJZwC/OB42xkNsWdIAAP7l7HZUlwfHwOtzDK9ILKQGmbxJxf0uL4AA",
+          "width": 1920,
+          "height": 1280,
+          "aspectRatio": 1.5,
+          "isCover": true
+        },
+        {
+          "id": "monsoon-prewedding-2",
+          "rawName": "02-rain-umbrella-silhouette.jpg",
+          "alt": "Monsoon Prewedding - Rain umbrella silhouette",
+          "full": "/optimized/monsoon-prewedding/02-rain-umbrella-silhouette-1600.webp",
+          "thumb": "/optimized/monsoon-prewedding/02-rain-umbrella-silhouette-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAwCdASoUAA0APyV8tVGuJ6UisAgBwCSJY2R5U0AV7gpnJqAA/u0gOgiJ+lp4ajZQutNdTHF7yfybMTvBFoPztkH0AAAA",
+          "width": 1920,
+          "height": 1280,
+          "aspectRatio": 1.5,
+          "isCover": false
+        },
+        {
+          "id": "monsoon-prewedding-3",
+          "rawName": "03-pench-forest-canopy.jpg",
+          "alt": "Monsoon Prewedding - Pench forest canopy",
+          "full": "/optimized/monsoon-prewedding/03-pench-forest-canopy-1600.webp",
+          "thumb": "/optimized/monsoon-prewedding/03-pench-forest-canopy-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAABwAwCdASoUAA0APyWCtlKuKKUisAgBwCSJZwAAUbErYesfo4AA/uXsdlSXB8fA62ODDl0K+ArS7JvhfOhAAA==",
+          "width": 1920,
+          "height": 1280,
+          "aspectRatio": 1.5,
+          "isCover": false
+        },
+        {
+          "id": "monsoon-prewedding-4",
+          "rawName": "04-twilight-lanterns.jpg",
+          "alt": "Monsoon Prewedding - Twilight lanterns",
+          "full": "/optimized/monsoon-prewedding/04-twilight-lanterns-1600.webp",
+          "thumb": "/optimized/monsoon-prewedding/04-twilight-lanterns-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAwCdASoUAA0APyV8tVGuJ6UisAgBwCSJYwCw7B42xkNSKarwAP7l7HZUlwfHwOvnUAD44tKMMcN+mVhmextOFSkkHKgA",
+          "width": 1920,
+          "height": 1280,
+          "aspectRatio": 1.5,
+          "isCover": false
+        }
+      ]
+    },
+    {
+      "slug": "shubham-siddhi",
+      "title": "Shubham Siddhi",
+      "category": "Royal Wedding Story",
+      "photoCount": 5,
+      "cover": {
+        "id": "shubham-siddhi-1",
+        "rawName": "01-varmala-moment.jpg",
+        "alt": "Shubham Siddhi - Varmala moment",
+        "full": "/optimized/shubham-siddhi/01-varmala-moment-1600.webp",
+        "thumb": "/optimized/shubham-siddhi/01-varmala-moment-600.webp",
+        "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAwCdASoUAA0APyV6tVGuJ6UisAgBwCSJYwCdAB6Wg9jNUZ2QAAD+5exXprj5XTzjVkiUFRiAM2hbfXH5ED9Vd0o+AAAA",
+        "width": 1920,
+        "height": 1280,
+        "aspectRatio": 1.5,
+        "isCover": true
+      },
+      "photos": [
+        {
+          "id": "shubham-siddhi-1",
+          "rawName": "01-varmala-moment.jpg",
+          "alt": "Shubham Siddhi - Varmala moment",
+          "full": "/optimized/shubham-siddhi/01-varmala-moment-1600.webp",
+          "thumb": "/optimized/shubham-siddhi/01-varmala-moment-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAwCdASoUAA0APyV6tVGuJ6UisAgBwCSJYwCdAB6Wg9jNUZ2QAAD+5exXprj5XTzjVkiUFRiAM2hbfXH5ED9Vd0o+AAAA",
+          "width": 1920,
+          "height": 1280,
+          "aspectRatio": 1.5,
+          "isCover": true
+        },
+        {
+          "id": "shubham-siddhi-2",
+          "rawName": "02-sindoor-ritual.jpg",
+          "alt": "Shubham Siddhi - Sindoor ritual",
+          "full": "/optimized/shubham-siddhi/02-sindoor-ritual-1600.webp",
+          "thumb": "/optimized/shubham-siddhi/02-sindoor-ritual-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAABwAwCdASoUAA0APyV+tVIuKCUisAgBwCSJY2R5RgATjcV25wAA/u6E0IVy/br/wYJ+scvI5BI/fvTwpCBsIAAA",
+          "width": 1920,
+          "height": 1280,
+          "aspectRatio": 1.5,
+          "isCover": false
+        },
+        {
+          "id": "shubham-siddhi-3",
+          "rawName": "03-mandap-twilight.jpg",
+          "alt": "Shubham Siddhi - Mandap twilight",
+          "full": "/optimized/shubham-siddhi/03-mandap-twilight-1600.webp",
+          "thumb": "/optimized/shubham-siddhi/03-mandap-twilight-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAwCdASoUAA0APyV+tVIuKCUisAgBwCSJY2R5U0AV7gpnKoYAAP7tIDoIjo/eduW8yQ/BaNDI448vdmJxV6GteA1VAAAA",
+          "width": 1920,
+          "height": 1280,
+          "aspectRatio": 1.5,
+          "isCover": false
+        },
+        {
+          "id": "shubham-siddhi-4",
+          "rawName": "04-candid-laughter.jpg",
+          "alt": "Shubham Siddhi - Candid laughter",
+          "full": "/optimized/shubham-siddhi/04-candid-laughter-1600.webp",
+          "thumb": "/optimized/shubham-siddhi/04-candid-laughter-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAwCdASoUAA0APyV6tVGuJ6UisAgBwCSJQBOgA9LQexeAAwAA/tzV4RngCS60jO/G0h6ypptLmFuMDiUjqw++m9v51jAA",
+          "width": 1920,
+          "height": 1280,
+          "aspectRatio": 1.5,
+          "isCover": false
+        },
+        {
+          "id": "shubham-siddhi-5",
+          "rawName": "05-reception-walk.jpg",
+          "alt": "Shubham Siddhi - Reception walk",
+          "full": "/optimized/shubham-siddhi/05-reception-walk-1600.webp",
+          "thumb": "/optimized/shubham-siddhi/05-reception-walk-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAABwAwCdASoUAA0APyV8t1KuJ6WisAgBwCSJZQC7AB6Wg9jAe4AA/tzV4Rn3oxO1AoD0UE4NaPAAfU6X6S+GwCwAAAA=",
+          "width": 1920,
+          "height": 1280,
+          "aspectRatio": 1.5,
+          "isCover": false
+        }
+      ]
+    }
+  ]
+}

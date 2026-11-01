@@ -23,8 +23,13 @@
 
 ### Iteration 0: Project Setup & Specification
 - **Plan**: Initialize Git repository, write GSD workflow specifications (`PROJECT.md`, `REQUIREMENTS.md`, `ROADMAP.md`).
+- **Actions**: Initialized git repository, formulated comprehensive requirements, initialized `progress.md`.
+- **Status**: Completed.
+
+### Iteration 1: Phase 1 - Asset Pipeline & Discovery Engine
+- **Plan**: Setup directory structure, build automated image optimization script using `sharp`, seed sample wedding stories (`photos/shubham-siddhi/`, `photos/monsoon-prewedding/`, `photos/destination-udaipur/`), generate 1600px full WebP, 600px thumb WebP, and tiny base64 blur placeholders.
 - **Actions**:
-  - Initialized git repository.
-  - Formulated comprehensive requirements and 6-phase roadmap.
-  - Initialized `progress.md`.
-- **Status**: Completed. Proceeding to Phase 1 setup.
+  - Installed `three`, `gsap`, `lenis`, `sharp`, `vite`.
+  - Built `scripts/process-images.mjs` with automatic folder discovery, slug-to-title formatting, responsive webp generation, and `src/data/stories.json` manifest.
+  - Verified `npm run process-images` successfully processed 14 photos across 3 stories with zero errors.
+- **Status**: Phase 1 Verified. Proceeding to Phase 2.
