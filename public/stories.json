@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-01T03:38:39.631Z",
+  "generatedAt": "2026-11-01T04:40:21.259Z",
   "totalStories": 3,
-  "totalPhotos": 14,
+  "totalPhotos": 19,
   "stories": [
     {
       "slug": "destination-udaipur",
@@ -155,22 +155,34 @@
       "slug": "shubham-siddhi",
       "title": "Shubham Siddhi",
       "category": "Royal Wedding Story",
-      "photoCount": 5,
+      "photoCount": 10,
       "cover": {
         "id": "shubham-siddhi-1",
-        "rawName": "01-varmala-moment.jpg",
-        "alt": "Shubham Siddhi - Varmala moment",
-        "full": "/optimized/shubham-siddhi/01-varmala-moment-1600.webp",
-        "thumb": "/optimized/shubham-siddhi/01-varmala-moment-600.webp",
-        "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAwCdASoUAA0APyV6tVGuJ6UisAgBwCSJYwCdAB6Wg9jNUZ2QAAD+5exXprj5XTzjVkiUFRiAM2hbfXH5ED9Vd0o+AAAA",
-        "width": 1920,
-        "height": 1280,
-        "aspectRatio": 1.5,
+        "rawName": "01-shubham-siddhi-portrait.jpg",
+        "alt": "Shubham Siddhi - Shubham siddhi portrait",
+        "full": "/optimized/shubham-siddhi/01-shubham-siddhi-portrait-1600.webp",
+        "thumb": "/optimized/shubham-siddhi/01-shubham-siddhi-portrait-600.webp",
+        "placeholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwAwCdASoUAAgAPyV6tFGuJ6UisAgBwCSJZwAANkP7cj9xuwAA/k47Hdc3KVeigXn3F2lGKEChkMU2LLOPokG23Kt1rchvrfkOg1dOb8/JFfpkF9ZDRL0iGUAAAA==",
+        "width": 1280,
+        "height": 500,
+        "aspectRatio": 2.56,
         "isCover": true
       },
       "photos": [
         {
           "id": "shubham-siddhi-1",
+          "rawName": "01-shubham-siddhi-portrait.jpg",
+          "alt": "Shubham Siddhi - Shubham siddhi portrait",
+          "full": "/optimized/shubham-siddhi/01-shubham-siddhi-portrait-1600.webp",
+          "thumb": "/optimized/shubham-siddhi/01-shubham-siddhi-portrait-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwAwCdASoUAAgAPyV6tFGuJ6UisAgBwCSJZwAANkP7cj9xuwAA/k47Hdc3KVeigXn3F2lGKEChkMU2LLOPokG23Kt1rchvrfkOg1dOb8/JFfpkF9ZDRL0iGUAAAA==",
+          "width": 1280,
+          "height": 500,
+          "aspectRatio": 2.56,
+          "isCover": true
+        },
+        {
+          "id": "shubham-siddhi-2",
           "rawName": "01-varmala-moment.jpg",
           "alt": "Shubham Siddhi - Varmala moment",
           "full": "/optimized/shubham-siddhi/01-varmala-moment-1600.webp",
@@ -179,10 +191,10 @@
           "width": 1920,
           "height": 1280,
           "aspectRatio": 1.5,
-          "isCover": true
+          "isCover": false
         },
         {
-          "id": "shubham-siddhi-2",
+          "id": "shubham-siddhi-3",
           "rawName": "02-sindoor-ritual.jpg",
           "alt": "Shubham Siddhi - Sindoor ritual",
           "full": "/optimized/shubham-siddhi/02-sindoor-ritual-1600.webp",
@@ -194,7 +206,19 @@
           "isCover": false
         },
         {
-          "id": "shubham-siddhi-3",
+          "id": "shubham-siddhi-4",
+          "rawName": "02-traditional-varmala.jpg",
+          "alt": "Shubham Siddhi - Traditional varmala",
+          "full": "/optimized/shubham-siddhi/02-traditional-varmala-1600.webp",
+          "thumb": "/optimized/shubham-siddhi/02-traditional-varmala-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABQAwCdASoUAAgAPyWCtlKuKKUisAgBwCSJZQAAYfrD9/EIAAD+55PjDfPQcsY0XJkj+2yFD6RCeI7i3DEw9fyfPuAAAA==",
+          "width": 1280,
+          "height": 520,
+          "aspectRatio": 2.462,
+          "isCover": false
+        },
+        {
+          "id": "shubham-siddhi-5",
           "rawName": "03-mandap-twilight.jpg",
           "alt": "Shubham Siddhi - Mandap twilight",
           "full": "/optimized/shubham-siddhi/03-mandap-twilight-1600.webp",
@@ -206,7 +230,19 @@
           "isCover": false
         },
         {
-          "id": "shubham-siddhi-4",
+          "id": "shubham-siddhi-6",
+          "rawName": "03-sacred-rituals.jpg",
+          "alt": "Shubham Siddhi - Sacred rituals",
+          "full": "/optimized/shubham-siddhi/03-sacred-rituals-1600.webp",
+          "thumb": "/optimized/shubham-siddhi/03-sacred-rituals-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoUAAgAPyV8tFGuJ6UisAgBwCSJZACw7CHuD86pQCEcz2AA/upynKqgQtTt71clW8KN6DXn42cMKZJAnetAh5LP0sFLvHgN4/S2hQS/4/Ga+ouAAAA=",
+          "width": 1280,
+          "height": 500,
+          "aspectRatio": 2.56,
+          "isCover": false
+        },
+        {
+          "id": "shubham-siddhi-7",
           "rawName": "04-candid-laughter.jpg",
           "alt": "Shubham Siddhi - Candid laughter",
           "full": "/optimized/shubham-siddhi/04-candid-laughter-1600.webp",
@@ -218,7 +254,31 @@
           "isCover": false
         },
         {
-          "id": "shubham-siddhi-5",
+          "id": "shubham-siddhi-8",
+          "rawName": "04-celebration-mandap.jpg",
+          "alt": "Shubham Siddhi - Celebration mandap",
+          "full": "/optimized/shubham-siddhi/04-celebration-mandap-1600.webp",
+          "thumb": "/optimized/shubham-siddhi/04-celebration-mandap-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAwCdASoUAAgAPyV8tFGuJ6UisAgBwCSJZwAAUks2SAAA/s2FMvLcBXIvm/PW6rJ5P2DIZIB4YAAA",
+          "width": 1280,
+          "height": 500,
+          "aspectRatio": 2.56,
+          "isCover": false
+        },
+        {
+          "id": "shubham-siddhi-9",
+          "rawName": "05-reception-moments.jpg",
+          "alt": "Shubham Siddhi - Reception moments",
+          "full": "/optimized/shubham-siddhi/05-reception-moments-1600.webp",
+          "thumb": "/optimized/shubham-siddhi/05-reception-moments-600.webp",
+          "placeholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAAAQAwCdASoUAAgAPyV8tVIuJ6UisAgBwCSJaQAAetEwdwAA/u3hn5nlFLGwAAAA",
+          "width": 1280,
+          "height": 500,
+          "aspectRatio": 2.56,
+          "isCover": false
+        },
+        {
+          "id": "shubham-siddhi-10",
           "rawName": "05-reception-walk.jpg",
           "alt": "Shubham Siddhi - Reception walk",
           "full": "/optimized/shubham-siddhi/05-reception-walk-1600.webp",

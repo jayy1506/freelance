@@ -1,0 +1,126 @@
+{
+  "about": {
+    "badge": "LUXURY WEDDING DOCUMENTARIAN",
+    "title": "Preserving raw emotion, timeless grace, and the grandeur of Indian weddings.",
+    "lead": "Based in Nagpur and traveling worldwide, Gaurav Dhage crafts heirloom visual legacies for couples who cherish authentic moments, fine-art aesthetics, and cinematic grandeur.",
+    "stats": [
+      { "number": "12+", "label": "Years Behind the Lens" },
+      { "number": "350+", "label": "Couples Celebrated" },
+      { "number": "40+", "label": "Destination Weddings" },
+      { "number": "15+", "label": "National & Global Honors" }
+    ]
+  },
+  "process": [
+    {
+      "step": "01",
+      "title": "The First Meeting & Chemistry",
+      "description": "We sit over coffee or a video call to understand who you are, your personal romance, family nuances, and the distinctive rhythm of your celebration."
+    },
+    {
+      "step": "02",
+      "title": "The Moodboard & Pre-Shoot",
+      "description": "From misty sunrise shoots in Pench forest reserves to royal palatial silhouettes in Rajasthan, we define a custom cinematic look tailored solely to you."
+    },
+    {
+      "step": "03",
+      "title": "The Wedding Day Immersion",
+      "description": "Unobtrusive, discreet, and endlessly attentive. We capture genuine tears, stolen glances, vibrant pheras, and electric sangeet dance floors without staged awkwardness."
+    },
+    {
+      "step": "04",
+      "title": "The Masterpiece Curation",
+      "description": "Each frame receives meticulous color grading in our signature warm champagne palette, accompanied by a 4K bespoke wedding film and handcrafted Italian leather albums."
+    }
+  ],
+  "packages": [
+    {
+      "id": "classic",
+      "name": "The Heritage Tale",
+      "tagline": "Ideal for Intimate & Traditional Weddings (1-2 Days)",
+      "price": "₹1,85,000",
+      "priceNote": "Starting investment • Custom dates upon request",
+      "popular": false,
+      "features": [
+        "Lead Candid Photographer (Gaurav Dhage)",
+        "Traditional Photography & Lighting Master",
+        "Full Day Coverage across All Key Ceremonies",
+        "400+ Meticulously Retouched Fine-Art Digital Images",
+        "Online Private Gallery with 1-Year Cloud Access",
+        "High-Resolution Print Release & Social Media Teasers"
+      ]
+    },
+    {
+      "id": "royal",
+      "name": "The Royal Cinematic Experience",
+      "tagline": "Our Signature Full Wedding Story (2-3 Days)",
+      "price": "₹3,40,000",
+      "priceNote": "Most Loved • Limited to 20 Celebrations Annually",
+      "popular": true,
+      "features": [
+        "Complete Photography & Cinema Team led by Gaurav Dhage",
+        "Cinematic 4K Wedding Film (5-8 Minutes) + Full Length Documentary",
+        "Pre-Wedding Couple Shoot with Styling & Location Scouting",
+        "Aerial Drone Cinematography (Weather & Venue Permitting)",
+        "750+ High-Resolution Master Grade Photographs",
+        "Handcrafted 12x18 Luxury Flush-Mount Leather Heirloom Album (40 Pages)"
+      ]
+    },
+    {
+      "id": "imperial",
+      "name": "The Imperial Destination",
+      "tagline": "Grand Scale Multi-Day Palace & Overseas Celebrations",
+      "price": "₹5,20,000",
+      "priceNote": "Bespoke Production • All Travel & Logistics Handled",
+      "popular": false,
+      "features": [
+        "Comprehensive 3-5 Days Multi-Camera Production",
+        "Next-Day Edit Teaser delivered before your Reception ends",
+        "Dual Cinematic Films (Romantic Vignette + 60-Minute Extended Feature)",
+        "Exclusive Couple Concept Shoot + Family Vanity Portraits Studio Setup",
+        "Two Artisan Leather Heirloom Albums + Two Parent Gift Folios",
+        "All Raw Footage & Full Resolution Stills delivered on Custom Walnut Wood USB"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Gaurav doesn't merely click photographs; he captures the soul of the wedding. Looking through our Chitnavis Centre gallery brings tears and smiles every single time. The gold lighting in his frames is unmatched.",
+      "couple": "Siddhi & Shubham",
+      "location": "Nagpur Wedding",
+      "venue": "Chitnavis Centre",
+      "rating": 5
+    },
+    {
+      "quote": "From our pre-wedding in the rainy hills of Pench to our grand palace wedding in Udaipur, Gaurav and his team became like family. They were so calm, invisible during the rituals, yet captured every heartfelt moment.",
+      "couple": "Radhika & Aditya",
+      "location": "Destination Wedding",
+      "venue": "Jagmandir Island Palace, Udaipur",
+      "rating": 5
+    },
+    {
+      "quote": "The 3D website won us over before we even met, and the actual wedding film blew our expectations completely out of the water. If you want cinematic memories, GDPF is the only choice.",
+      "couple": "Tanvi & Rohan",
+      "location": "Nagpur Wedding",
+      "venue": "Tuli Imperial, Ramdaspeth",
+      "rating": 5
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How far in advance should we reserve our wedding date?",
+      "a": "Because Gaurav personally documents each wedding to guarantee pristine artistry, we accept a strictly limited number of commissions each year. Most couples book between 6 to 12 months ahead."
+    },
+    {
+      "q": "Do you travel for destination weddings outside of Nagpur?",
+      "a": "Absolutely. Over 40% of our weddings are destination celebrations across Udaipur, Jaipur, Goa, Kerala, and international venues. Travel and accommodation can be arranged directly or included in your bespoke proposal."
+    },
+    {
+      "q": "When do we receive our completed photographs and cinematic film?",
+      "a": "You receive a curated 'First Sneak Peek' (30-40 frames) within 72 hours of your wedding day. The full master-retouched gallery and cinematic films are completed within 6 to 8 weeks."
+    },
+    {
+      "q": "Can we customize our package features?",
+      "a": "Yes! Every celebration is unique. We gladly customize coverage hours, album quantities, drone setups, and pre-wedding shoots to fit your specific itinerary."
+    }
+  ]
+}
