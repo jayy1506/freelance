@@ -37,6 +37,18 @@ export class Lightbox {
       this.nextStoryBtn.addEventListener('click', () => this.nextStory());
     }
 
+    // Effect switching buttons
+    this.effectBtns = this.modal.querySelectorAll('.effect-chip-btn');
+    this.activeEffect = 'gold';
+    this.imgEl.classList.add('effect-gold');
+
+    this.effectBtns.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        const effect = e.currentTarget.getAttribute('data-effect');
+        this.setEffect(effect);
+      });
+    });
+
     // Backdrop click
     this.modal.addEventListener('click', (e) => {
       if (e.target === this.modal || e.target.classList.contains('story-modal-stage')) {
@@ -152,4 +164,21 @@ export class Lightbox {
       this.imgEl.style.opacity = '1';
     };
   }
+
+  setEffect(effectName) {
+    this.activeEffect = effectName;
+    this.imgEl.classList.remove('effect-gold', 'effect-cinema', 'effect-bw', 'effect-raw');
+    this.imgEl.classList.add(`effect-${effectName}`);
+
+    if (this.effectBtns) {
+      this.effectBtns.forEach(btn => {
+        if (btn.getAttribute('data-effect') === effectName) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+    }
+  }
 }
+
