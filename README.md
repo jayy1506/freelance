@@ -1,4 +1,12 @@
-# Gaurav Dhage Photography & Films (GDPF.IN)
+# Gaurav Dhage Photography & Films — Web Experience
+
+![Vite](https://img.shields.io/badge/Vite-3776AB) ![Three.js](https://img.shields.io/badge/Three.js-009688)
+
+**Editorial photography portfolio and booking enquiries**
+
+[Website](https://gdpf.in) · [Source](src/)
+
+---
 
 Production luxury wedding photography website for **Gaurav Dhage Photography & Films**, based in Nagpur, India (domain: [GDPF.IN](https://gdpf.in)).
 
@@ -94,3 +102,7 @@ This produces a static, standalone production distribution in the `/dist` direct
 - **Local Dev Server**: `npm run dev`
 - **Re-run Image Pipeline**: `npm run process-images`
 - **Preview Production Build**: `npm run preview`
+
+---
+
+Maintained by [Jay Thakre](https://github.com/jayy1506).
